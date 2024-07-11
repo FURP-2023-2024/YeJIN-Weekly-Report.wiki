@@ -1,4 +1,3 @@
-**Week 1**
 1. Set up Ubuntu and ROS.
 
 <img src="https://github.com/FURP-2023-2024/YeJIN-Weekly-Report/assets/174349687/30855aa6-6fe4-48c1-9a22-8993c65e9b72" width="800" height="600" />
@@ -20,3 +19,5 @@
 
 <img src="https://github.com/FURP-2023-2024/YeJIN-Weekly-Report/assets/174349687/0f9c9274-99ff-4fdb-a06e-52770b572b99" width="800" height="600"/>
 <img src="https://github.com/FURP-2023-2024/YeJIN-Weekly-Report/assets/174349687/2e29dd98-28e4-4810-ad26-1b837c72ff9e" width="800" height="300"/>
+
+5. Topic and message
