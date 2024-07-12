@@ -21,3 +21,7 @@
 <img src="https://github.com/FURP-2023-2024/YeJIN-Weekly-Report/assets/174349687/2e29dd98-28e4-4810-ad26-1b837c72ff9e" width="800" height="300"/>
 
 5. Topic and message
+    * publisher and subscriber
+    * met one priblem when using "toplist echo /group1"
+<img src="https://github.com/user-attachments/assets/21f7dc09-8375-453b-98c3-3d67629ac58e" width="800" height="600"/>
+<img src="https://github.com/user-attachments/assets/cc944f32-1a66-4b7a-ad6e-6ba4d8ac44c2" width="800" height="600"/>
